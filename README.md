@@ -10,8 +10,7 @@ I strive to create unique solutions that address real-world challenges and provi
   <img src="https://komarev.com/ghpvc/?username=ankitsingh2105&label=Profile%20views&color=0e75b6&style=flat" alt="ankitsingh2105" />
 </p>
 
-- 🔭 Currently I am an Intern at [Digistay](https://digistay.ai/)
-- 🌱 I’m currently learning **NextJS, NestJS, Prisma**
+- 🔭 Engineerin at [Digistay](https://digistay.ai/)
 - 👨‍💻 All of my projects are available at [ankitsinghchauhan.in](https://www.ankitsinghchauhan.in)
 - 💬 Ask me about **Docker, AWS, WebSockets, WebRTC, Real-Time Applications, Chrome Extensions**
 - 📫 How to reach me **ankitchauhan21500@gmail.com**
